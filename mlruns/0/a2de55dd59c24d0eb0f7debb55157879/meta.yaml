@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/a2de55dd59c24d0eb0f7debb55157879/artifacts
+end_time: 1763207666307
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a2de55dd59c24d0eb0f7debb55157879
+run_name: charming-fly-662
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763207665618
+status: 3
+tags: []
+user_id: Aarchi kunchal

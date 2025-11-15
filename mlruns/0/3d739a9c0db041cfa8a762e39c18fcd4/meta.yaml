@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/3d739a9c0db041cfa8a762e39c18fcd4/artifacts
+end_time: 1763207178052
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3d739a9c0db041cfa8a762e39c18fcd4
+run_name: righteous-bear-215
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763207176555
+status: 3
+tags: []
+user_id: Aarchi kunchal

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/548117599223014137/207bad71e5f24db99718b6297b392906/artifacts
+end_time: 1763207919148
+entry_point_name: ''
+experiment_id: '548117599223014137'
+lifecycle_stage: active
+run_id: 207bad71e5f24db99718b6297b392906
+run_name: placid-asp-536
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763207918432
+status: 3
+tags: []
+user_id: Aarchi kunchal
