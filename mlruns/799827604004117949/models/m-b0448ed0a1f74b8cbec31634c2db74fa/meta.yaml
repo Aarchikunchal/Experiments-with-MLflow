@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/yashk/OneDrive/Desktop/MLops%20youtube/Experiments-with-MLflow/mlruns/799827604004117949/models/m-b0448ed0a1f74b8cbec31634c2db74fa/artifacts
+creation_timestamp: 1763214132953
+experiment_id: '799827604004117949'
+last_updated_timestamp: 1763214139297
+model_id: m-b0448ed0a1f74b8cbec31634c2db74fa
+model_type: null
+name: random_forest
+source_run_id: f444912f84954f4dade8035ded2654ca
+status: 2
+status_message: null

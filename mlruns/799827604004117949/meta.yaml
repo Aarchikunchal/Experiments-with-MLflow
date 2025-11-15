@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/yashk/OneDrive/Desktop/MLops%20youtube/Experiments-with-MLflow/mlruns/799827604004117949
+creation_time: 1763213303122
+experiment_id: '799827604004117949'
+last_update_time: 1763213303122
+lifecycle_stage: active
+name: breast-cancer-rf-hp

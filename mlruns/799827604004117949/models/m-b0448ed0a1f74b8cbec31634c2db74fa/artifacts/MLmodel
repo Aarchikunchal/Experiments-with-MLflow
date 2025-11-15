@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/yashk/OneDrive/Desktop/MLops%20youtube/Experiments-with-MLflow/mlruns/799827604004117949/models/m-b0448ed0a1f74b8cbec31634c2db74fa/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.6.0
+model_id: m-b0448ed0a1f74b8cbec31634c2db74fa
+model_size_bytes: 317818
+model_uuid: m-b0448ed0a1f74b8cbec31634c2db74fa
+prompts: null
+run_id: f444912f84954f4dade8035ded2654ca
+utc_time_created: '2025-11-15 13:42:13.028644'
